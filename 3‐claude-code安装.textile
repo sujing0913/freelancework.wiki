@@ -20,5 +20,4 @@ setx ANTHROPIC_DEFAULT_SONNET_MODEL "qwen3.5-plus"
 setx ANTHROPIC_DEFAULT_OPUS_MODEL "qwen3.5-plus"
 setx CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC "1"
 
-3、进入claude_code安装路径下执行
-[图片]
+3、进入claude_code安装路径下输入claude则进入工作界面
